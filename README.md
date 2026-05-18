@@ -1,6 +1,6 @@
 # A real-time chat application built with FastAPI and WebSockets.
 
-[MIT License](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Features
  
